@@ -90,3 +90,4 @@ The first cell downloads the data (about 23 MB) and reads the Excel file once. T
 1. [Sentiment Analysis](https://github.com/satushankar/sentiment-analysis): text, supervised
 2. [Online Shoppers Intention](https://github.com/satushankar/online-shoppers-intention): tabular, supervised, imbalanced classes
 3. **Customer Segmentation** (this one): unsupervised, K-Means
+4. [Digit Recognition](https://github.com/satushankar/digit-recognition): computer vision, deep learning, CNN
